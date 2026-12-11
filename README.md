@@ -18,3 +18,5 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
   * Project 5 Chapter 8: Dimensionality Reduction
   * Project 6 Chapter 10: Artificial Neural Networks
   * Project 7 Chapter 16: Natural Language Processing
+* **Link to the Project Notebooks:**<br>
+  * https://drive.google.com/drive/folders/1PM2-TTH-e6Je_U8mcZQW8557Pqr25cRS?usp=drive_link
